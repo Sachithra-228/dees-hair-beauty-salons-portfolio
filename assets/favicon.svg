@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#3a0b17"/>
+  <!-- an arched mirror with a D inside -->
+  <path d="M12 56V28C12 15 20 8 32 8s20 7 20 20v28z" fill="none" stroke="#e8cb8c" stroke-width="3.500"/>
+  <path d="M24 22h8c7 0 11 4.200 11 10s-4 10-11 10h-8z M30.500 28v8h1.800c3 0 4.500-1.600 4.500-4s-1.500-4-4.500-4z" fill="#fbf2e8" fill-rule="evenodd"/>
+  <circle cx="50" cy="14" r="2.600" fill="#ffd77a"/><circle cx="14" cy="14" r="1.800" fill="#ffd77a"/>
+</svg>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dee's Hair &amp; Beauty Salons — Channel your best look</title>
+  <meta name="description" content="Dee's Hair &amp; Beauty Salons: hair colour, hair treatments, makeup, Sothys facials and more at five branches. Channel your appointment in a minute.">
+  <meta property="og:title" content="Dee's Hair &amp; Beauty Salons — Channel your best look">
+  <meta property="og:description" content="Pick a branch, pick a service, pick a time. Your appointment slip is ready in a minute.">
+  <meta property="og:image" content="https://dees-hair-beauty-salons-portfolio.vercel.app/assets/img/makeup-red.jpg">
+  <meta name="theme-color" content="#3a0b17">
+  <link rel="icon" href="favicon.ico?v=1" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg?v=1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body class="loading">
+
+  <!-- loading screen: cutting the ribbon -->
+  <div id="loader" aria-hidden="true">
+    <div class="curtain l"></div><div class="curtain r"></div>
+    <div class="load-ui">
+      <p class="script">Dee's</p>
+      <div class="ribbon-track">
+        <div class="ribbon" id="ribbon"></div>
+        <svg class="scissors" id="scissors" viewBox="0 0 64 40" aria-hidden="true">
+          <g class="blade b1"><path d="M6 6 L60 19 L58 22 L4 10 Z"/></g>
+          <g class="blade b2"><path d="M6 34 L60 21 L58 18 L4 30 Z"/></g>
+          <circle cx="8" cy="8" r="6" fill="none" stroke-width="2.500"/><circle cx="8" cy="32" r="6" fill="none" stroke-width="2.500"/>
+        </svg>
+      </div>
+      <p class="load-line"><span id="loadWord">Preparing your chair</span> <b id="loadPct">0</b>%</p>
+    </div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Dee's, home"><span class="script">Dee's</span></a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#menu">Services</a>
+      <a href="#looks">Looks</a>
+      <a href="#reels">Reels</a>
+      <a href="#book">Channel</a>
+      <a href="#team">Careers</a>
+      <a class="nav-cta" href="#book">Book now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero: the mirror -->
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Hair · Beauty · Bridal</p>
+        <h1><span class="script">Dee's</span><span>Hair &amp; Beauty Salons</span></h1>
+        <p class="lead">“Bringing the best looks of you.” Colour, care, makeup and skin, from Salon Dee's by Dilukshi Narangoda, at five branches around Colombo.</p>
+        <div class="cta">
+          <a class="btn" href="#book">Channel your appointment</a>
+          <a class="btn ghost" href="#menu">See the services</a>
+        </div>
+        <ul class="facts">
+          <li><b data-count="5">0</b><span>branches</span></li>
+          <li><b data-count="18.4" data-dec="1" data-suffix="K">0</b><span>Instagram followers</span></li>
+          <li><b data-count="5000" data-suffix="+">0</b><span>posts of happy looks</span></li>
+        </ul>
+      </div>
+      <div class="mirror-wrap">
+        <div class="mirror" id="mirror">
+          <div class="bulbs" id="bulbs" aria-hidden="true"></div>
+          <div class="glass">
+            <img id="mirrorImg" src="assets/img/makeup-red.jpg" alt="A model with sleek ponytail and glowing makeup against a deep red wall">
+            <canvas id="sparkle" aria-hidden="true"></canvas>
+            <span class="shine" aria-hidden="true"></span>
+          </div>
+        </div>
+        <button class="mirror-btn" id="mirrorBtn" aria-label="Show another look">Next look ✦</button>
+        <p class="mirror-note" id="mirrorNote">Makeup by Dilukshi Narangoda</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-run" id="marquee">
+      <span>Hair Colour</span><i>✦</i><span>Keratin</span><i>✦</i><span>Hair Botox</span><i>✦</i><span>Nano Plasty</span><i>✦</i><span>Makeup</span><i>✦</i><span>Hydra Facial</span><i>✦</i><span>Gel Nails</span><i>✦</i><span>Bridal</span><i>✦</i>
+    </div></div>
+
+    <!-- services menu -->
+    <section id="menu" class="menu wrap">
+      <p class="eyebrow reveal">The menu</p>
+      <h2 class="title reveal">What shall we do <em>for you</em> today?</h2>
+      <p class="sub reveal">Hover a service for a peek, tap to read more, then book it in one tap.</p>
+      <ul class="svc" id="svcList"></ul>
+      <figure class="peek" id="peek" aria-hidden="true"><img src="" alt=""></figure>
+    </section>
+
+    <!-- fan of looks -->
+    <section id="looks" class="fan-sec">
+      <div class="wrap">
+        <p class="eyebrow reveal">The looks</p>
+        <h2 class="title reveal">A fan of <em>finished looks</em></h2>
+        <p class="sub reveal" id="fanSub">Slide across the fan to spread it open. Tap a card to see it big.</p>
+      </div>
+      <div class="fan" id="fan" aria-label="Photo fan"></div>
+    </section>
+
+    <!-- reels -->
+    <section id="reels" class="reels wrap">
+      <p class="eyebrow reveal">In motion</p>
+      <h2 class="title reveal">Watch the <em>glow-ups</em></h2>
+      <div class="reel-row" id="reelRow"></div>
+    </section>
+
+    <!-- booking -->
+    <section id="book" class="book">
+      <div class="wrap">
+        <p class="eyebrow reveal">Channel an appointment</p>
+        <h2 class="title reveal">Book your chair <em>in a minute</em></h2>
+        <p class="sub reveal">Choose a branch, a service and a time. We'll prepare your appointment slip and open WhatsApp so you can send it to the branch, who will confirm your time.</p>
+
+        <form class="booker reveal" id="booker" novalidate>
+          <div class="steps">
+            <fieldset>
+              <legend><i>1</i> Choose your branch</legend>
+              <div class="chairs" id="chairs" role="radiogroup" aria-label="Branch"></div>
+            </fieldset>
+            <fieldset>
+              <legend><i>2</i> Choose a service</legend>
+              <div class="chips" id="svcChips" role="radiogroup" aria-label="Service"></div>
+            </fieldset>
+            <fieldset>
+              <legend><i>3</i> Pick a day and time</legend>
+              <div class="row2">
+                <label>Preferred date<input type="date" id="fDate" required></label>
+                <label>Preferred time<input type="time" id="fTime" required></label>
+              </div>
+              <div class="quick" id="quickTimes">
+                <button type="button" data-t="10:00">Morning</button><button type="button" data-t="14:00">Afternoon</button><button type="button" data-t="17:00">Evening</button>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend><i>4</i> Who is it for?</legend>
+              <div class="row2">
+                <label>Your name<input type="text" id="fName" autocomplete="name" placeholder="e.g. Nimali" required></label>
+                <label>A note (optional)<input type="text" id="fNote" placeholder="Hair length, colour idea, event date…"></label>
+              </div>
+            </fieldset>
+            <p class="error" id="formError" role="alert" hidden></p>
+          </div>
+
+          <aside class="slip" id="slip" aria-live="polite">
+            <div class="slip-top">
+              <p class="script">Dee's</p>
+              <p class="mono">Appointment slip</p>
+            </div>
+            <dl>
+              <div><dt>Branch</dt><dd id="sBranch">Choose a branch</dd></div>
+              <div><dt>Service</dt><dd id="sService">Choose a service</dd></div>
+              <div><dt>Date</dt><dd id="sDate">—</dd></div>
+              <div><dt>Time</dt><dd id="sTime">—</dd></div>
+              <div><dt>Name</dt><dd id="sName">—</dd></div>
+            </dl>
+            <div class="tear" aria-hidden="true"></div>
+            <div class="slip-actions">
+              <button type="submit" class="btn wa" id="sendBtn">Send on WhatsApp</button>
+              <a class="btn ghost" id="callBtn" href="#book">Call this branch</a>
+            </div>
+            <p class="fine">Your slip opens in WhatsApp for you to send. Nothing is stored on this website. The branch will confirm your time.</p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- team -->
+    <section id="team" class="team wrap">
+      <div class="team-card reveal">
+        <p class="eyebrow">Careers</p>
+        <h2>Join the <em>Dee's family</em></h2>
+        <p>Experienced hair professionals are welcome at the Colombo 07 and Piliyandala branches. Send your CV on WhatsApp.</p>
+        <div class="cta">
+          <a class="btn" id="cv1" href="#">CV to Colombo 07</a>
+          <a class="btn ghost" id="cv2" href="#">CV to Piliyandala</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="follow" class="follow">
+      <p class="script big">Stay glowing</p>
+      <a class="btn" href="https://www.instagram.com/dees_hairbeauty_salons/" target="_blank" rel="noopener">Follow @dees_hairbeauty_salons</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dee's Hair &amp; Beauty Salons</p>
+    <p>A concept website by SYNCODE. The salon's photos and videos belong to Dee's Hair &amp; Beauty Salons and the credited photographers.</p>
+  </footer>
+
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Viewer">
+    <button class="close" data-close aria-label="Close">×</button>
+    <button class="nav-btn prev" id="mPrev" aria-label="Previous">‹</button>
+    <div class="modal-box" id="modalBox"></div>
+    <button class="nav-btn next" id="mNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
