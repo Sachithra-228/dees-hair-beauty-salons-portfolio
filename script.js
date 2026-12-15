@@ -208,6 +208,7 @@
   });
 
   /* ---------- booking ---------- */
+  // Branch "chairs": picking one fills the slip and decides which WhatsApp / phone number the booking goes to.
   const chairIcon = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 6h16v14H12z"/><path d="M9 20h22l-2 8H11z"/><path d="M20 28v6M13 36h14"/></svg>';
   const chairs = $('#chairs'), chips = $('#svcChips');
   chairs.innerHTML = branches.map(b => `<button type="button" class="chair" role="radio" aria-checked="false" data-b="${b.id}">${chairIcon}<b>${b.name}</b><small>${b.show}</small></button>`).join('');
